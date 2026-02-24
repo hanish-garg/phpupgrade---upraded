@@ -1,0 +1,13 @@
+{
+    "name": "app/phpupgrade",
+    "description": "PHP 8.4 Application",
+    "type": "project",
+    "require": {
+        "php": "^8.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
